@@ -1,0 +1,8 @@
+
+                    cleaned_line
+--------------------------------
+1,"first part$@second part",done
+2,"no breaks here",pending
+3,plain
+,open
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_crlf_remover_quotestate",
+  "source_file": "crlf_remover.sas",
+  "source_blob_sha": "cc72245ee81fb634a4a2384506ea633b81b51314",
+  "source_commit": "fc726dfd8a1426d4bf2aeb14cdcefbdde7821d42",
+  "tier": "real_data",
+  "notes": "Exercises the snippet's open-quote state machine: %let repA/repD replacement chars, OPEN toggled on a double quote, CR(0D)->repD and LF(0A)->repA inside quotes only. Source streams a CSV via RECFM=N binary read and rewrites in place; this bundle feeds the same algorithm REDCap-style records carrying embedded CR/LF inside a quoted field (in-memory, so the bundle is self-contained), and confirms CR/LF outside quotes is left untouched per the author's documented rule."
+}
